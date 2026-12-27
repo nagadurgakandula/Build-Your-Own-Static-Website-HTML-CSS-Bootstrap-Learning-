@@ -1,0 +1,61 @@
+# HTML CODE
+
+<!DOCTYPE html>
+<html>
+
+<head>
+</head>
+
+<body>
+    <div class="bg-contianer">
+        <h1 class="heading">DurgaNavya</h1>
+        <p class="message-text message-sent ">Hello Navya,how are you?</p>
+        <p class="message-text message-received ">Hi Durga,I am good.How about you? </p>
+        <p class="message-text message-text message-sent">I'm fine.I published my website recently</p>
+        <p class="message-text message-received ">Oh great Durga can you send me the URL?</p>
+        <p class="message-text message-sent">https://varakumar ccbp.tech</p>
+        <p class="message-text message-received">Awesome Durga,where did you learn?</p>
+        <p class="message-text message-sent">NxtWave ccbp 4.0 program</p>
+    </div>
+</body>
+
+</html>
+
+#CSS CODE
+
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-contianer {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/chatbg.png");
+    height: 130vh;
+    width: 80vw;
+    background-size: cover;
+}
+
+.heading {
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    background-color: #52606d;
+    padding: 18px;
+}
+
+.message-received {
+    background-color: #52606d;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    padding: 8px;
+    margin: 10px;
+}
+
+.message-sent {
+    text-align: right;
+    background-color: #47a3f3;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding: 8px;
+    margin: 10px;
+
+}
