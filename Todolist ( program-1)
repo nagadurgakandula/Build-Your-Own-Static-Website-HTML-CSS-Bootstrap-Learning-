@@ -1,0 +1,79 @@
+# HTML CODE 
+
+<!DOCTYPE html>
+<html>
+
+<head></head>
+
+<body>
+    <div class="container">
+        <h1 class="main-heading">Todolist</h1>
+        <p class="description-text">Each day I will accomplish one thing on my todo
+            list </p>
+        <p class="sub-heading">Read a Book</p>
+        <p class="task-text">I don't think that human race will survive
+            the next thousand years,unless we spread into space.
+            there are to many accidents that can befalllife on
+            a simple planet.But I'm an optimist...</p>
+        <button class="button">Start</button>
+        <P class="footer-link">Don't skip introduction</P>
+    </div>
+</body>
+
+</html>
+
+# CSS CODE
+
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.container {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/todolistbg.png");
+    text-align: center;
+    height: 100vh;
+    width: 70vw;
+    background-size: cover;
+}
+
+.main-heading {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    font-family: Roboto;
+}
+
+.description-text {
+    text-align: center;
+    color: white;
+    font-family: Roboto;
+    font-size: 13px;
+}
+
+.sub-heading {
+    text-align: left;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: Roboto;
+}
+
+.task-text {
+    color: white;
+    font-family: Roboto;
+    font-size: 13px;
+}
+
+.button {
+    color: white;
+    background-color: orange;
+    height: 35px;
+    width: 75px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.footer-link {
+    color: white;
+    font-size: 11px;
+    font-family: Roboto;
+    text-decoration: underline;
+}
