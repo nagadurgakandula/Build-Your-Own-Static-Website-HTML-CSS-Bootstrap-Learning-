@@ -1,0 +1,461 @@
+# HTML CODE
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="bg-container">
+        <div id="sectionPodcast">
+            <div class="container1">
+                <h1 class="headingc1">Podcasts</h1>
+            </div>
+            <div class="subcontainer1">
+                <div class="for2image1 d-flex flex-row">
+                    <div class="sc1">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="image1" />
+                        <h1 class="heading1" onclick="display('sectionPurijagannadhPAGE')">Puri jagannadh</h1>
+                        <p class="para1">24 Episodes</p>
+                    </div>
+                    <div class="sc1">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="image1" />
+                        <h1 class="heading2" onclick="display('sectionTedxtalksPAGE')">Tedx talks</h1>
+                        <p class="para2">12 Episodes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="subcontainer1">
+                <div class="for2image1 d-flex flex-row">
+                    <div class="sc1">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="image1" />
+                        <h1 class="heading1" onclick="display('sectionSadhguruPAGE')">Sadhguru</h1>
+                        <p class="para2">49 Episodes</p>
+                    </div>
+                    <div class="sc1">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="image1" />
+                        <h1 class="heading2" onclick="display('sectionOnpurposePAGE')">On purpose</h1>
+                        <p class="para2">49 Episodes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="sectionPurijagannadhPAGE">
+
+            <div class="pjpC1 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <p class="pjpP1">Podcast</p>
+                    <h1 class="pjpH1">Puri Jagannadh<br>Podcast</h1>
+                    <p class="pjpP2">The Puri Jagannadh Podcast</p>
+                </div>
+            </div>
+            <div class="pjpC2 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Molecular Gastronomy</h1>
+                    <p class="pjpPc">Anything happens there it <br> will you cook...</p>
+                    <p class="pjpPb">15 min</p>
+                </div>
+            </div>
+            <div class="pjpC3 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Mysterious book</h1>
+                    <p class="pjpPc">The Voynich manuscript is<br> the 15th century book...</p>
+                    <p class="pjpPb">12 min</p>
+                </div>
+            </div>
+            <div class="pjpC4 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Predator Drone</h1>
+                    <p class="pjpPc">The most power full drone<br> it is the 10 feet height...</p>
+                    <p class="pjpPb">10 min</p>
+                </div>
+            </div>
+            <div class="pjpC5 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/puri-jagannadh-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Paella</h1>
+                    </h1>
+                    <p class="pjpPc">The national dish of spain .It <br> Was first star...</p>
+                    <p class="pjpPb">6 min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button class="button" onclick="display('sectionPodcast')">Back</button>
+            </div>
+        </div>
+        <div id="sectionTedxtalksPAGE">
+
+            <div class="pjpC1 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <p class="pjpP1">Podcast</p>
+                    <h1 class="pjpH1">The Tedx<br>Podcast</h1>
+                    <p class="pjpP2">The Tedx Podcast</p>
+                </div>
+            </div>
+            <div class="pjpC2 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">The science of fraction</h1>
+                    <p class="pjpPc">Tribology:it's a funny <br> sounding word you might...</p>
+                    <p class="pjpPb">12 min</p>
+                </div>
+            </div>
+            <div class="pjpC3 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Unleash you</h1>
+                    <p class="pjpPc">What can you learn from the<br> world's most enduringly...</p>
+                    <p class="pjpPb">8 min</p>
+                </div>
+            </div>
+            <div class="pjpC4 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">3 Psychological tricks</h1>
+                    <p class="pjpPc">We all want to save more<br> money-but over all...</p>
+                    <p class="pjpPb">10 min</p>
+                </div>
+            </div>
+            <div class="pjpC5 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tedx-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">The case for stubborn</h1>
+                    </h1>
+                    <p class="pjpPc">The decade is a moment of <br>choice unlike any we...</p>
+                    <p class="pjpPb">12 min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button class="button" onclick="display('sectionPodcast')">Back</button>
+            </div>
+        </div>
+        <div id="sectionSadhguruPAGE">
+
+            <div class="pjpC1 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <p class="pjpP1">Podcast</p>
+                    <h1 class="pjpH1">The Sadhguru<br>Podcast</h1>
+                    <p class="pjpP2">The Sadhguru Podcast</p>
+                </div>
+            </div>
+            <div class="pjpC2 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Head or heart</h1>
+                    <p class="pjpPc">Sadhguru shares his <br> Wisdom on how to make...</p>
+                    <p class="pjpPb">13 min</p>
+                </div>
+            </div>
+            <div class="pjpC3 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">How to equlip yourself</h1>
+                    <p class="pjpPc">Society and human<br> interactions are going...</p>
+                    <p class="pjpPb">15 min</p>
+                </div>
+            </div>
+            <div class="pjpC4 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Isha kriya</h1>
+                    <p class="pjpPc">Rooted in the timeless<br> wisdom if the yogic...</p>
+                    <p class="pjpPb">16 min</p>
+                </div>
+            </div>
+            <div class="pjpC5 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/sadhguru-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Paella</h1>
+                    </h1>
+                    <p class="pjpPc">The national dish of spain .It <br> Was first star...</p>
+                    <p class="pjpPb">6 min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button class="button" onclick="display('sectionPodcast')">Back</button>
+            </div>
+        </div>
+        <div id="sectionOnpurposePAGE">
+
+            <div class="pjpC1 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <p class="pjpP1">Podcast</p>
+                    <h1 class="pjpH1">On Purpose with<br>Jay</h1>
+                    <p class="pjpP2">The jay shetty Podcast</p>
+                </div>
+            </div>
+            <div class="pjpC2 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Patric Bet David</h1>
+                    <p class="pjpPc">Anything happens there it <br> will you cook...</p>
+                    <p class="pjpPb">10 min</p>
+                </div>
+            </div>
+            <div class="pjpC3 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">5 Techniques to cope</h1>
+                    <p class="pjpPc">Does anxiety looms around<br> every corner of year...</p>
+                    <p class="pjpPb">4 min</p>
+                </div>
+            </div>
+            <div class="pjpC4 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">Radhanath Swami ON</h1>
+                    <p class="pjpPc">World-renowned spritual<br> leader and philanthropist...</p>
+                    <p class="pjpPb">12 min</p>
+                </div>
+            </div>
+            <div class="pjpC5 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/on-purpose-img.png" class="imagepjpI1" />
+                </div>
+                <div>
+                    <h1 class="pjpHb">3 ways to let go</h1>
+                    <p class="pjpPc">Do the opinions of others<br> veer you from the core...</p>
+                    <p class="pjpPb">13 min</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-end">
+                <button class="button" onclick="display('sectionPodcast')">Back</button>
+            </div>
+        </div>
+
+
+
+
+    </div>
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
+
+
+# CSS CODE 
+
+
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    height: 100vh;
+    width: 56vw;
+    border: 5px solid pink;
+    padding-top: 1px;
+}
+
+.container1 {
+    height: 30vh;
+    width: 55vw;
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/podcasts-bg.png");
+    background-size: cover;
+
+}
+
+.subcontainer1 {
+    margin-top: 40px;
+    border: 6px solid pink;
+    height: 180px;
+    width: 55vw;
+
+}
+
+.for2image1 {
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    margin-left: 33px;
+}
+
+.headingc1 {
+    color: white;
+    font-size: 30px;
+    font-family: "Roboto";
+    padding: 10px;
+
+}
+
+.image1 {
+    height: 100px;
+    width: ;
+}
+
+.heading1 {
+    font-size: 15px;
+    margin-left: 10px;
+    color: #151765;
+    font-family: "Roboto";
+    font-weight: bold;
+    padding: 5px;
+}
+
+.para1 {
+    font-size: 15px;
+    color: #5a7184;
+    margin-left: 20px;
+    font-family: "Roboto";
+}
+
+.heading2 {
+    font-size: 15px;
+    font-family: "Roboto";
+    margin-left: 20px;
+    font-weight: bold;
+    color: #151765;
+    padding: 5px;
+}
+
+.para2 {
+    font-size: 15px;
+    margin-left: 20px;
+    color: #5a7184;
+    font-family: "Roboto";
+}
+
+
+
+
+.pjpC1 {
+    background-color: #151765;
+    padding: 4px;
+    height: 20vh;
+    width: px;
+    padding: 20px;
+    /*  margin-top: 5px;*/
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid transparent;
+
+}
+
+.imagepjpI1 {
+    height: 100px;
+    width: ;
+}
+
+.pjpP1 {
+    font-size: 10px;
+    color: white;
+    padding: 0px 10px;
+    font-family: "Roboto";
+}
+
+.pjpH1 {
+    font-size: 20px;
+    color: white;
+    font-family: "Roboto";
+    padding: 0px 10px;
+
+}
+
+.pjpP2 {
+    font-size: 10px;
+    color: white;
+    padding: 0px 10px;
+    font-family: "Roboto";
+
+}
+
+.pjpC2 {
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.pjpC3 {
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.pjpC4 {
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.pjpC5 {
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.pjpHb {
+    color: #151765;
+    font-size: 15px;
+    font-family: "Roboto";
+    padding: 0px 15px;
+    font-weight: bold;
+}
+
+.pjpPc {
+    color: #5a7184;
+    font-size: 12px;
+    padding: 0px 15px;
+    font-family: "Roboto";
+
+}
+
+.pjpPb {
+    color: #5a7184;
+    font-size: 10px;
+    padding: 0px 15px;
+    font-family: "Roboto";
+
+}
+
+.button {
+    border-radius: 10px;
+    background-color: #151765;
+    color: white;
+    font-size: 12px;
+    width: 70px;
+    margin: 10px;
+}
