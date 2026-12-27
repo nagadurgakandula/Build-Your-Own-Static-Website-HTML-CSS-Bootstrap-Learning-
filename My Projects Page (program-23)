@@ -1,0 +1,349 @@
+# HTML CODE
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="sectionPAGE1">
+        <div class="bg-container1">
+            <div class="container1bg1">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/software-developer-img.png" class="image1bg1">
+                </div>
+                <div>
+                    <h1 class="heading1c1bg1">My Projects</h1>
+                    <p class="para1c1bg1">These are a few of my static Website projects that i have developed using<br>HTML,CSS and Bootstrap</p>
+                </div>
+            </div>
+            <div class="container2bg1 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/advanced-technologies-img.png" class="image2bg1" onclick="display('sectionPAGE2')">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-img.png" class="image2bg1" onclick="display('sectionPAGE3')">
+            </div>
+            <div class="container2bg1 d-flex flex-row">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/food-img.png" class="image2bg1" onclick="display('sectionPAGE4')">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/news-paper-img.png" class="image2bg1" onclick="display('sectionPAGE5')">
+            </div>
+        </div>
+    </div>
+    <div id="sectionPAGE2">
+        <div class="bg-containerSPTS d-flex flex-column justify-content-end">
+            <div class="card-containerSPTS">
+                <h1 class="main-headingSPTS">Advanced Technologies</h1>
+                <p class="paraSPTS">Machineary and equipment developed from the application of scientific knowledge.</p>
+                <button class="button1SPTS">Learn more</button>
+                <button class="button2SPTS" onclick="display('sectionPAGE1')">Back</button>
+            </div>
+        </div>
+    </div>
+    <div id="sectionPAGE3">
+        <div class="diwali-top-section">
+            <h1 class="diwali-top-section-heading">
+                Celebrate Diwali with your friends
+            </h1>
+        </div>
+        <div class="diwali-bottom-section">
+            <div class="d-flex flex-row justify-content-center">
+                <div class="diwali-card-item">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/lamp-img.png" class="diwali-card-image" />
+                    <h1 class="diwali-card-name">Diwali Air Balloon</h1>
+                    <p class="diwali-card-price">Rs 369</p>
+                </div>
+
+                <div class="diwali-card-item">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diya-img.png" class="diwali-card-image" />
+                    <h1 class="diwali-card-name">Diwali - Lamp</h1>
+                    <p class="diwali-card-price">Rs 50</p>
+                </div>
+            </div>
+            <div class="d-flex flex-row justify-content-center">
+                <div class="diwali-card-item">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/firework-img.png" class="diwali-card-image" />
+                    <h1 class="diwali-card-name">Sparklers</h1>
+                    <p class="diwali-card-price">Rs 150</p>
+                </div>
+
+                <div class="diwali-card-item">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/firecracker-img.png" class="diwali-card-image" />
+                    <h1 class="diwali-card-name">Fire Cracker</h1>
+                    <p class="diwali-card-price">Rs 560</p>
+                </div>
+            </div>
+            <button class="btn btn-primary" onclick="display('sectionPAGE1')">Back</button>
+        </div>
+    </div>
+
+    <div id="sectionPAGE4">
+        <div class="bg-containerS4 d-flex flex-column justify-content-end">
+            <div class="background-colorS4">
+                <h1 class="headingS4">Happy Meals</h1>
+                <p class="paraS4">Discover the best foods over the 1,000 restaurants</p>
+                <button class="buttonS4">Book Now</button>
+                <button class="btn btn-primary" onclick="display('sectionPAGE1')">Back</button>
+            </div>
+        </div>
+    </div>
+    <div id="sectionPAGE5">
+        <div class="bg-containerP5 d-flex flex-column justify-content-end">
+            <div class="containerP5">
+                <p class="paraP5">NEWS OF THE DAY</p>
+                <h1 class="headingP5">iB Cricket announces world's first Virtual Reality Cricket League</h1>
+                <p class="main-paraP5">iB Cricket and Viu together have announced the World's
+                    first virtual reality cricket league fearuring 12 international
+                    cricketers,who will be competing againest each other for
+                    the iB Cricket Super Over League title in Mumbai.Iconic
+                    cricketrslike Virender Sehwag,Suresh Raina,Brendon
+                    McCullum will be competing in the league.</p>
+                <button class="buttonP5">Read more</button>
+                <button class="btn btn-primary" onclick="display('sectionPAGE1')">Back</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
+
+
+# CSS CODE
+
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+
+.bg-container1 {
+    background-color: white;
+    height: 100vh;
+    width: 60vw;
+    padding: 30px;
+    text-align: center;
+    border: 4px solid deeppink;
+}
+
+.container1bg1 {
+    border: 4px solid deeppink;
+    font-family: "Bree Serif";
+    /* margin: 20px;*/
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.image1bg1 {
+    height: 35vh;
+    width: 29vw;
+
+}
+
+.heading1c1bg1 {
+    font-size: 25px;
+    color: #183b56;
+
+}
+
+.para1c1bg1 {
+    font-size: 13px;
+    color: #616e7c;
+}
+
+.container2bg1 {
+    border: 4px solid deeppink;
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+}
+
+.image2bg1 {
+    height: 15vh;
+    width: 24vw;
+}
+
+
+
+
+.bg-containerSPTS {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/advanced-technologies-img.png");
+    height: 100vh;
+    width: 60vw;
+    background-size: cover;
+}
+
+.card-containerSPTS {
+    background-color: #ffffff;
+    padding: 15px;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.main-headingSPTS {
+    color: #5752ab;
+    font-size: 24px;
+    font-family: "Bree serif";
+}
+
+.paraSPTS {
+    font-family: "roboto";
+    color: #323f4b;
+}
+
+.button1SPTS {
+    background-color: #ffffff;
+    color: #171f46;
+    border-radius: 8px;
+    border-color: #d7dfe9;
+    font-family: "roboto";
+    height: 35px;
+    width: 140px;
+    margin: 10px;
+}
+
+.button2SPTS {
+    background-color: #5752ab;
+    color: #ffffff;
+    border-radius: 8px;
+    font-family: "roboto";
+    height: 35px;
+    width: 140px;
+    margin: 10px;
+}
+
+
+
+
+.diwali-top-section {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-bg.png");
+    height: 40vh;
+    background-size: cover;
+}
+
+.diwali-top-section-heading {
+    color: white;
+    font-family: "Caveat";
+    font-size: 36px;
+    width: 200px;
+    padding: 20px;
+}
+
+.diwali-bottom-section {
+    text-align: center;
+    background-color: #e6f6ff;
+    padding: 15px;
+}
+
+.diwali-card-item {
+    text-align: center;
+    background-color: white;
+    width: 150px;
+    border-radius: 9px;
+    padding: 16px;
+    margin: 15px;
+}
+
+.diwali-card-image {
+    height: 64px;
+    width: 64px;
+}
+
+.diwali-card-name {
+    color: #616e7c;
+    font-family: "Roboto";
+    font-size: 15px;
+    margin: 5px;
+}
+
+.diwali-card-price {
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 15px;
+    color: #323f4b;
+}
+
+
+
+
+.bg-containerS4 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/foodbg.png");
+    height: 110vh;
+    width: 65vw;
+    background-size: cover;
+
+}
+
+.background-colorS4 {
+    background-color: #f6c56e;
+    padding: 15px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.headingS4 {
+    font-family: "Bree Serif";
+    font-size: 28px;
+    padding: px;
+}
+
+.paraS4 {
+    color: #323f4b;
+    font-weight: bold;
+    font-family: Roboto;
+}
+
+.buttonS4 {
+    font-family: Roboto;
+    font-size: 10px;
+    border-radius: 5px;
+    border-width: 0px;
+    height: 33px;
+    width: 100px
+}
+
+
+
+
+
+.bg-containerP5 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/newsbg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.containerP5 {
+    background-color: #ffffff;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding: 15px;
+}
+
+.paraP5 {
+    font-size: 12px;
+    color: #7b8794;
+    font-family: "Roboto";
+}
+
+.headingP5 {
+    font-size: 17px;
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+.main-paraP5 {
+    color: #7b8794;
+    font-size: 13px;
+    font-family: "Roboto";
+}
+
+.buttonP5 {
+    border-radius: 7px;
+    background-color: #323f4b;
+    color: #ffffff;
+    padding: 5px;
+    height: 37px;
+    width: 120px;
+}
