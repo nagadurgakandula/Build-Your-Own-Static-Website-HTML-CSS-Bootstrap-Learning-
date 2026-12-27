@@ -1,0 +1,305 @@
+# HTML CODE
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="sectionPAGE1">
+        <div class="bg-container1">
+            <h1 class="main-heading1bg1">Popular Book</h1>
+            <div class="container1bg1 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png" class="image1bg1">
+                </div>
+                <div class="sub2-container1bg1">
+                    <h1 class="heading1c1bg1">Wings of Fire</h1>
+                    <p class="para1c1bg1">An Autobiography of<br> Abdul Kalam</p>
+                    <p class="para2c1bg1">by Arun Tiwari</p>
+                    <button class="buttonc1bg1 btn btn-primary" onclick="display('sectionPAGE2')">Read Now</button>
+                </div>
+            </div>
+            <h1 class="main-heading2bg1">Recommended Books</h1>
+            <div class="container2bg1 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png" class="image2bg1" />
+                </div>
+                <div class="sub2-container2bg1">
+                    <h1 class="heading1c2bg1">The 3 Mistakes of my life</h1>
+                    <p class="para2c2bg1">Indian author<br> by chetan Bhagat</p>
+                    <button class="buttonc1bg1 btn btn-primary" onclick="display('sectionPAGE3')">Read Now</button>
+                </div>
+            </div>
+            <div class="container3bg1 d-flex flex-row">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/harrypotter-img.png" class="image2bg1" />
+                </div>
+                <div class="sub2-container2bg1">
+                    <h1 class="heading1c2bg1">Harry Potter</h1>
+                    <p class="para2c2bg1">and the sorcerer's stone<br> by J.K. Rowling by chetan Bhagat</p>
+                    <button class="buttonc1bg1 btn btn-primary" onclick="display('sectionPAGE4')">Read Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="sectionPAGE2">
+        <div class="bg-container2">
+            <div class="container1bg2">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-apj-img.png" class="image1bg2">
+                </div>
+                <div>
+                    <h1 class="heading1c1bg2">Wings of Fire</h1>
+                    <p class="para1c1bg2">by arun Tiwari</p>
+                </div>
+            </div>
+            <p class="parabg2">Every common man who by his sheer grit and hard work<br>
+                achievs success should share his with the rest for<br>
+                they may find inspiration and strength to go on,in his<br>
+                story.The 'Wings of Fire' is one such autobiography by<br>
+                visionary scientist Dr.APJ Abdul Kalam,Who from very<br>
+                humble beginnings rose to the president of India.The<br>
+                book is full of Dr.Kalam.It gives us an understanding on <br>
+                his Journey of success.
+            </p>
+            <button class="btn btn-warning" onclick="display('sectionPAGE1')">Back</button>
+            <button class="btn btn-primary">Buy Now</button>
+        </div>
+    </div>
+
+
+    <div id="sectionPAGE3">
+        <div class="bg-container3">
+            <div class="container1bg2">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/book-chetan-bhagat-img.png" class="image1bg2">
+                </div>
+                <div>
+                    <h1 class="heading1c1bg2">The 3 mistakes of my life</h1>
+                    <p class="para1c1bg2">by chetan Bhagat</p>
+                </div>
+            </div>
+            <p class="parabg2">The 3 Mistakes of my life is the third novel written by<br>
+                eminent Indian Author chetan Bhagat.Based on cricket,<br>
+                business and religion,the noval is set against the<br>
+                backdrop of besutiful city Ahmedabad.Revolving around<br>
+                three young Indian boys Omi,Ishaan and Govind,the<br>
+                book goes on to narrate how the three are trying their<br>
+                best to make ends meet in the city.Based on real events, <br>
+                the book starts with a dramatic twist,where Bhagat is<br>
+                reading an e-mail sent by young person Govind.
+            </p>
+            <button class="btn btn-warning" onclick="display('sectionPAGE1')">Back</button>
+            <button class="btn btn-primary">Buy Now</button>
+        </div>
+    </div>
+
+
+    <div id="sectionPAGE4">
+        <div class="bg-container3">
+            <div class="container1bg2">
+                <div>
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/harrypotter-img.png" class="image1bg2">
+                </div>
+                <div>
+                    <h1 class="heading1c1bg2">Harry Potter</h1>
+                    <p class="para1c1bg2">by J.K Rowling</p>
+                </div>
+            </div>
+            <p class="parabg2">Harry Potter's life is maserable.His parents are dead and<br>
+                he's stuck with his heartless relatives,who force him to<br>
+                live in a tiny closet under the stairs.But his fortune<br>
+                changes when he receives a letter that tells him the truth<br>
+                about himself: he's a wizard.A mysterious visitor rescues<br>
+                him from his relatives and takes him to his new home,<br>
+                Hogwarts school of Witchcraft and wizardry.After a<br>
+                lifetime of bottling up magical powers,Harry finally<br>
+                feels like a normal kid.
+            </p>
+            <button class="btn btn-warning" onclick="display('sectionPAGE1')">Back</button>
+            <button class="btn btn-primary">Buy Now</button>
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
+
+
+CSS CODE
+
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container1 {
+    background-color: #1b1b1b;
+    height: 100vh;
+    width: 60vw;
+    padding: 20px;
+}
+
+.main-heading1bg1 {
+    color: white;
+    font-family: "Bree Serif";
+    font-size: 30px;
+    padding: px;
+    border: 4px solid white;
+}
+
+.container1bg1 {
+    height: 23h;
+    width: 54vw;
+    border: 4px solid blue;
+    margin-top: 13px;
+    background-color: #e6f6ff;
+    border-radius: 13px;
+    display: flex;
+}
+
+.image1bg1 {
+    height: 25vh;
+    width: 25vw;
+}
+
+.sub2-container1bg1 {
+    border: 4px solid deeppink;
+    width: 30vw;
+    padding: 15px;
+    font-family: "Bree Serif";
+}
+
+.heading1c1bg1 {
+    font-size: 17px;
+    color: #183b56;
+    /*#9aa5b1 */
+}
+
+.para1c1bg1 {
+    font-size: 14px;
+}
+
+.para2c1bg1 {
+    font-size: 13px;
+    color: #9aa5b1;
+}
+
+.buttonc1bg1 {
+    font-size: 13px;
+    font-family: "Roboto";
+}
+
+.main-heading2bg1 {
+    color: white;
+    font-family: "Bree Serif";
+    font-size: 20px;
+    padding: px;
+    border: 4px solid white;
+    margin: 10px;
+
+}
+
+.container2bg1 {
+    border: 4px solid white;
+    height: 24vh;
+    width: 54vw;
+}
+
+.image2bg1 {
+    height: 23vh;
+    width: 20vw;
+}
+
+.sub2-container2bg1 {
+    border: 4px solid deeppink;
+    width: 30vw;
+    padding: 15px;
+    font-family: "Bree Serif";
+}
+
+.heading1c2bg1 {
+    font-size: 17px;
+    color: white;
+    /*#9aa5b1 */
+}
+
+.para2c2bg1 {
+    font-size: 13px;
+    color: #9aa5b1;
+}
+
+.container3bg1 {
+    border: 4px solid white;
+    height: 24vh;
+    width: 54vw;
+    margin-top: 20px;
+}
+
+
+
+.bg-container2 {
+    background-color: #1b1b1b;
+    height: 100vh;
+    width: 60vw;
+    padding: 30px;
+    text-align: center;
+}
+
+.container1bg2 {
+    border: 4px solid deeppink;
+    font-family: "Bree Serif";
+    /* margin: 20px;*/
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.image1bg2 {
+    height: 35vh;
+    width: 29vw;
+
+}
+
+.heading1c1bg2 {
+    font-size: 25px;
+    color: white;
+}
+
+.para1c1bg2 {
+    font-size: 13px;
+    color: #9aa5b1;
+}
+
+.parabg2 {
+    color: #e4e7eb;
+    font-family: "Bree Serif";
+    font-size: 12px;
+    height: auto;
+    width: 50vw;
+    border: 4px solid deeppink;
+    margin-top: 20px;
+
+    line-height: 2.1;
+}
+
+
+.bg-container3 {
+    background-color: #1b1b1b;
+    height: 100vh;
+    width: 60vw;
+    padding: 30px;
+    text-align: center;
+}
