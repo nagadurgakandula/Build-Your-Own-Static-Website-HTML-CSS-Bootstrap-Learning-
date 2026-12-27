@@ -3,15 +3,15 @@ A collection of practical projects and programs using HTML, CSS, and Bootstrap, 
 
 A structured collection of HTML, CSS, and Bootstrap concepts, code examples, and practical exercises covering webpage structure, elements, attributes, styling, layouts, Flexbox, and responsive web design.
 
-Build Your Own Static Website
+# Build Your Own Static Website
 
-HTML, CSS & Bootstrap Learning
+# HTML, CSS & Bootstrap Learning
 
 This repository contains my learning materials, code examples, and practical exercises covering the fundamentals of HTML, CSS, and Bootstrap.
 
-📚 Topics Covered
+## 📚 Topics Covered
 
-1. HTML Fundamentals
+## 1. HTML Fundamentals
 
 Basic HTML Document Structure
 
@@ -25,7 +25,7 @@ Ordered and Unordered Lists
 
 HTML Attributes (id, onclick, src, href and target)
 
-2. CSS Fundamentals
+## 2. CSS Fundamentals
 
 CSS Syntax
 
@@ -45,7 +45,7 @@ CSS Reusability
 
 Multiple Class Names
 
-3. Bootstrap Fundamentals
+## 3. Bootstrap Fundamentals
 
 Introduction to Bootstrap
 
@@ -59,11 +59,11 @@ Justify Content
 
 Bootstrap Utility Classes
 
-🎯 Learning Objective
+## 🎯 Learning Objective
 
 To understand the fundamentals of frontend web development and gain practical experience in building and styling static websites using HTML, CSS, and Bootstrap.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 HTML5
 
