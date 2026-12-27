@@ -1,0 +1,197 @@
+# HTML CODE
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="bg-container">
+        <div class="container1 d-flex flex-row">
+            <div>
+                <h1 class="headingc1">All you need to know <br> about COVID-19</h1>
+                <button class="buttonc1">Know more</button>
+            </div>
+            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/medicalcare-img.png" />
+        </div>
+        <div class="container2 d-flex flex-row">
+            <div class="imagec2">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/coronavirus-img.png" />
+            </div>
+            <div class="containerhp2">
+                <h1 class="headingc1">COVID-19 Test</h1>
+                <p class="parac2">If you think you have been exposed to noval coronavirus (covid-19)....more</p>
+            </div>
+        </div>
+        <h1 class="bg-heading1">symptoms</h1>
+        <div class="container3 d-flex flex-row">
+            <div class="div1">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/cough-img.png" />
+                <p class="parac3">Dry Couch</p>
+            </div>
+            <div class="div2">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/fever-img.png" />
+                <p class="parac3">High Fever</p>
+            </div>
+            <div class="div3">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/headache-img.png" />
+                <p class="parac3">Headache</p>
+            </div>
+        </div>
+        <h1 class="bg-heading2">videos</h1>
+        <div class="container4 d-flex flex-row">
+            <div>
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/doctor-img.png" />
+            </div>
+            <div>
+                <h1 class="headingc4">To prevent the spread of...</h1>
+                <p class="parac4">If you think you been exposed to novel corona virus (COVID-19)</p>
+                <button class=" button btn btn-primary">Watch Video</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+
+
+
+# CSS CODE
+
+
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-container {
+    height: 115vh;
+    width: 70vw;
+    border: 5px solid #0967d219;
+}
+
+.container1 {
+    padding: 10px;
+
+}
+
+.headingc1 {
+    font-size: 15px;
+    color: #70707;
+    color: #323f4b;
+    font-family: "Roboto", ;
+}
+
+.buttonc1 {
+    border-radius: 7px;
+    font-size: 12px;
+    height: 30px;
+    width: 86px;
+    background-color: #0967d2;
+    color: white;
+    border-width: 0px;
+    font-family: "Roboto";
+}
+
+.container2 {
+    padding: 11px;
+    border-radius: 10px;
+    background-color: #0967d219;
+    margin: 10px;
+    gap: 12px;
+}
+
+.headingc2 {
+    font-size: 15px;
+    color: #323f4b;
+    font-family: "Roboto";
+}
+
+.parac2 {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #707070;
+    font-weight: 500;
+}
+
+.bg-heading1 {
+    font-size: 15px;
+    color: #707070;
+    padding: 10px;
+}
+
+.container3 {
+    margin: 10px;
+    gap: 20px;
+    padding: 10px;
+
+}
+
+.div1 {
+    background-color: #3ebd93;
+    font-size: 12px;
+    width: 80px;
+    border-radius: 10px;
+    padding: 5px;
+    color: white;
+}
+
+.div2 {
+    background-color: #e668a7;
+    font-size: 12px;
+    width: 80px;
+    border-radius: 10px;
+    padding: 5px;
+    color: white;
+}
+
+.div3 {
+    background-color: #a368fc;
+    font-size: 12px;
+    width: 80px;
+    border-radius: 10px;
+    padding: 5px;
+    color: white;
+}
+}
+
+.parac3 {
+    padding: 10px;
+}
+
+.bg-heading2 {
+    font-size: 16px;
+    color: #707070;
+    padding: 10px;
+}
+
+.container4 {
+    background-color: #a12d3919;
+    border-radius: 10px;
+    margin: 10px;
+    height: 125px;
+    padding: 10px;
+    gap: 10px;
+}
+
+.headingc4 {
+    font-size: 15px;
+    color: #323f4b;
+    font-family: "Roboto", ;
+}
+
+.parac4 {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #707070;
+    font-weight: 500;
+}
+
+.button {
+    font-family: "Roboto", ;
+    font-size: 12px;
+    color: white;
+    border-radius: 10px;
+}
